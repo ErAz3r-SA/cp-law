@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://law.cpconsultings.me/sitemap.xml
