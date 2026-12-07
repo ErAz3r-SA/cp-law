@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="heritage">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CP Attorneys | Chris Pretorius — Litigation, Insolvency & Commercial Law</title>
+  <meta name="description" content="Chris Pretorius Attorneys in Worcester, Western Cape. High Court & Magistrate's Court litigation, insolvency applications, creditor-debtor remedies, commercial contracts, and deceased estates." />
+  <link rel="canonical" href="https://law.cpconsultings.me/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root, [data-theme="heritage"] {
+      --bg: #FAF8F5;
+      --surface: #FFFFFF;
+      --surface-alt: #F2EDE4;
+      --primary: #0F172A;
+      --primary-fg: #FAF8F5;
+      --accent: #9A7B3E;
+      --accent-soft: rgba(154, 123, 62, 0.12);
+      --text: #1E293B;
+      --muted: #526071;
+      --border: #E2DBD0;
+      --shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.08);
+    }
+    [data-theme="boland"] {
+      --bg: #F6F8F6;
+      --surface: #FFFFFF;
+      --surface-alt: #EBF0EC;
+      --primary: #1B3B2B;
+      --primary-fg: #F6F8F6;
+      --accent: #A67C46;
+      --accent-soft: rgba(166, 124, 70, 0.12);
+      --text: #1C2B23;
+      --muted: #4E6156;
+      --border: #D5E0D8;
+      --shadow: 0 10px 30px -12px rgba(27, 59, 43, 0.08);
+    }
+    [data-theme="dark"] {
+      --bg: #0B1120;
+      --surface: #131C31;
+      --surface-alt: #19243E;
+      --primary: #C5A059;
+      --primary-fg: #0B1120;
+      --accent: #D4AF6A;
+      --accent-soft: rgba(212, 175, 106, 0.14);
+      --text: #F1F5F9;
+      --muted: #94A3B8;
+      --border: #24324D;
+      --shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.45);
+    }
+    [data-theme="stone"] {
+      --bg: #F9F6F4;
+      --surface: #FFFFFF;
+      --surface-alt: #EFE9E6;
+      --primary: #4A1C24;
+      --primary-fg: #F9F6F4;
+      --accent: #8C6239;
+      --accent-soft: rgba(140, 98, 57, 0.12);
+      --text: #271E20;
+      --muted: #635356;
+      --border: #DFD5D2;
+      --shadow: 0 10px 30px -12px rgba(74, 28, 36, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      transition: background 0.25s ease, color 0.25s ease;
+      padding-bottom: 64px;
+    }
+    @media (min-width: 861px) { body { padding-bottom: 0; } }
+
+    h1, h2, h3, .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      line-height: 1.15;
+    }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+
+    /* Top Division Switcher Bar */
+    .division-bar {
+      background: var(--primary);
+      color: var(--primary-fg);
+      font-size: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .division-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .division-tabs { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .div-pill {
+      padding: 4px 10px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 600;
+      color: var(--primary-fg);
+      opacity: 0.78;
+      border: 1px solid transparent;
+      transition: 0.2s;
+    }
+    .div-pill.active {
+      opacity: 1;
+      border-color: var(--accent);
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .div-pill:hover { opacity: 1; }
+
+    /* Main Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(8px);
+    }
+    .nav-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 76px;
+      padding: 10px 0;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .brand-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+    .brand-sub {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .nav-links { display: flex; gap: 20px; align-items: center; }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 13.5px;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .nav-links a:hover { color: var(--accent); }
+
+    .controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .ctrl-select, .ctrl-btn {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .ctrl-btn:hover, .ctrl-select:hover { border-color: var(--accent); }
+
+    /* Hero */
+    .hero {
+      padding: 68px 0 64px;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: clamp(36px, 4.8vw, 54px);
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+    .hero p {
+      font-size: 16.5px;
+      color: var(--muted);
+      max-width: 590px;
+      margin-bottom: 28px;
+    }
+    .cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: 0.2s;
+      font-family: inherit;
+    }
+    .btn-primary { background: var(--primary); color: var(--primary-fg); }
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-outline { background: transparent; border-color: var(--border); color: var(--text); }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* Crest Card */
+    .crest-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .crest-card svg {
+      width: 156px;
+      height: 156px;
+      color: var(--text);
+      margin-bottom: 14px;
+    }
+    .qual-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 12px;
+    }
+    .qual-pill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .crest-caption {
+      font-size: 12.5px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      margin-top: 16px;
+    }
+
+    /* Sections */
+    section { padding: 68px 0; border-bottom: 1px solid var(--border); }
+    .section-head { max-width: 680px; margin-bottom: 40px; }
+    .section-head h2 { font-size: clamp(30px, 3.6vw, 40px); margin-bottom: 10px; }
+    .section-head p { color: var(--muted); font-size: 16px; }
+
+    /* Interactive Matter Triage */
+    .triage-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .triage-options { display: flex; flex-direction: column; gap: 12px; }
+    .triage-btn {
+      text-align: left;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      cursor: pointer;
+      transition: 0.2s;
+      color: var(--text);
+      font-family: inherit;
+    }
+    .triage-btn:hover { border-color: var(--accent); }
+    .triage-btn.active {
+      border-color: var(--accent);
+      background: var(--surface-alt);
+      box-shadow: var(--shadow);
+    }
+    .triage-btn-title { font-weight: 700; font-size: 15px; display: block; margin-bottom: 4px; }
+    .triage-btn-sub { font-size: 13px; color: var(--muted); display: block; }
+
+    .triage-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+    .triage-panel h3 { font-size: 28px; margin-bottom: 10px; }
+    .triage-panel p { color: var(--muted); font-size: 14.5px; margin-bottom: 18px; }
+    .step-list { list-style: none; margin-bottom: 20px; }
+    .step-list li {
+      padding: 8px 0 8px 26px;
+      position: relative;
+      font-size: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .step-list li:last-child { border-bottom: none; }
+    .step-list li span.num {
+      position: absolute;
+      left: 0;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .doc-box {
+      background: var(--surface-alt);
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    /* Practice Cards */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+    .card-num {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.12em;
+      margin-bottom: 8px;
+    }
+    .card h3 { font-size: 25px; margin-bottom: 10px; }
+    .card p { font-size: 14.5px; color: var(--muted); margin-bottom: 14px; }
+    .card ul { list-style: none; font-size: 13.5px; color: var(--text); }
+    .card li { padding: 5px 0 5px 16px; position: relative; }
+    .card li::before { content: "•"; color: var(--accent); position: absolute; left: 0; font-weight: 700; }
+
+    /* Cross-Link Banner */
+    .split-callout {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 26px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+    }
+
+    /* FAQ Accordion */
+    .faq-list { display: flex; flex-direction: column; gap: 12px; max-width: 820px; }
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px 20px;
+    }
+    summary {
+      font-weight: 600;
+      font-size: 15px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--accent); font-size: 20px; font-weight: 700; }
+    details[open] summary::after { content: "−"; }
+    details p { margin-top: 12px; font-size: 14.5px; color: var(--muted); }
+
+    /* Contact */
+    .contact-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 40px; }
+    .info-item { margin-bottom: 20px; }
+    .info-label {
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .info-val { font-size: 15px; font-weight: 500; margin-top: 3px; }
+    .info-val a { color: var(--text); text-decoration: none; }
+    .info-val a:hover { color: var(--accent); }
+
+    form {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+    .field { margin-bottom: 16px; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+    input, textarea, form select {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+    }
+    input:focus, textarea:focus, form select:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    textarea { min-height: 115px; resize: vertical; }
+    .form-status {
+      margin-top: 14px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    /* Footer */
+    footer { padding: 34px 0; font-size: 13px; color: var(--muted); }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .footer-links a, .footer-links button {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 13px;
+      cursor: pointer;
+      text-decoration: underline;
+      font-family: inherit;
+    }
+
+    /* Mobile Quick Bar */
+    .mobile-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--primary);
+      color: var(--primary-fg);
+      padding: 10px 16px;
+      z-index: 50;
+      gap: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .mobile-bar a {
+      flex: 1;
+      text-align: center;
+      padding: 9px 10px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.65);
+      z-index: 60;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      max-width: 560px;
+      width: 100%;
+      padding: 28px;
+      max-height: 85vh;
+      overflow-y: auto;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .triage-grid, .grid-2, .grid-3, .contact-grid, .field-row {
+        grid-template-columns: 1fr;
+      }
+      .nav-links { display: none; }
+      .mobile-bar { display: flex; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Division Switcher Bar -->
+  <div class="division-bar">
+    <div class="container division-inner">
+      <div class="division-tabs">
+        <a href="https://cpconsultings.me" class="div-pill" data-i18n="div_consult">← CP Consulting (Insolvency & Tax)</a>
+        <a href="https://law.cpconsultings.me" class="div-pill active" data-i18n="div_law">CP Attorneys (Legal Practice)</a>
+      </div>
+      <span data-i18n="loc_bar">Worcester, Western Cape • +27 76 536 8711</span>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <!-- Custom Etched Baobab & Two Elephants Crest -->
+        <svg width="42" height="42" viewBox="0 0 140 140" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="70" cy="70" r="65" stroke-opacity="0.3"/>
+          <circle cx="70" cy="70" r="60" stroke-dasharray="2 3" stroke-opacity="0.45"/>
+          <path d="M62 108V72M78 108V72" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M36 62c12-18 56-18 68 0M26 51c18-23 70-23 88 0M44 40c14-14 38-14 52 0M54 31c8-7 24-7 32 0" stroke-linecap="round"/>
+          <path d="M40 107c0-14 9-21 20-21s19 7 19 21M36 96c-4 3-5 8-3 11" stroke-linecap="round"/>
+          <path d="M78 107c0-10 7-15 15-15s14 5 14 15" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <div class="brand-title">CP ATTORNEYS</div>
+          <div class="brand-sub" data-i18n="brand_sub">Litigation • Insolvency Law • Commercial</div>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#triage" data-i18n="nav_triage">Your Situation</a>
+        <a href="#practice" data-i18n="nav_practice">Areas of Law</a>
+        <a href="#protocol" data-i18n="nav_protocol">How We Work</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="#contact" data-i18n="nav_contact">Instruct Us</a>
+      </nav>
+
+      <div class="controls">
+        <select id="toneSelect" class="ctrl-select" aria-label="Language Style">
+          <option value="plain">Plain Language</option>
+          <option value="formal">Formal Legal</option>
+        </select>
+        <select id="themeSelect" class="ctrl-select" aria-label="Color Theme">
+          <option value="heritage">Heritage Navy</option>
+          <option value="boland">Boland Sage</option>
+          <option value="dark">Executive Dark</option>
+          <option value="stone">Warm Stone</option>
+        </select>
+        <button class="ctrl-btn" id="langToggle" title="Switch English / Afrikaans">AF</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow" data-i18n="hero_eye"></span>
+        <h1 data-i18n="hero_title"></h1>
+        <p data-i18n="hero_desc"></p>
+        <div class="cta-row">
+          <a href="#contact" class="btn btn-primary" data-i18n="hero_cta1"></a>
+          <a href="https://wa.me/27765368711?text=Hello%20Chris%2C%20I%20would%20like%20to%20discuss%20a%20legal%20matter." target="_blank" rel="noopener" class="btn btn-outline" data-i18n="hero_cta2"></a>
+        </div>
+      </div>
+
+      <div class="crest-card">
+        <svg viewBox="0 0 160 160" fill="none" stroke="currentColor" stroke-width="1.9">
+          <circle cx="80" cy="80" r="74" stroke-opacity="0.25"/>
+          <circle cx="80" cy="80" r="68" stroke-dasharray="3 3" stroke-opacity="0.45"/>
+          <path d="M70 124V82M90 124V82" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M40 70c14-20 66-20 80 0M28 58c22-26 82-26 104 0M48 45c16-15 48-15 64 0M60 35c10-8 30-8 40 0" stroke-linecap="round"/>
+          <path d="M44 123c0-16 11-24 23-24s22 8 22 24M39 110c-5 4-6 9-3 13" stroke-linecap="round"/>
+          <path d="M88 123c0-12 8-18 17-18s16 6 16 18" stroke-linecap="round"/>
+        </svg>
+        <strong class="serif" style="font-size:24px; display:block;">Chris Pretorius</strong>
+        <span style="font-size:13px; color:var(--muted);" data-i18n="crest_role"></span>
+        <div class="qual-pills">
+          <span class="qual-pill">B. Proc.</span>
+          <span class="qual-pill" data-i18n="q_insolv">Diploma in Insolvency Law</span>
+          <span class="qual-pill" data-i18n="q_att">Attorney</span>
+        </div>
+        <div class="crest-caption" data-i18n="crest_note"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Triage Section -->
+  <section id="triage">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="tri_eye"></span>
+        <h2 data-i18n="tri_title"></h2>
+        <p data-i18n="tri_desc"></p>
+      </div>
+
+      <div class="triage-grid">
+        <div class="triage-options" id="triageButtons">
+          <button type="button" class="triage-btn active" data-case="0">
+            <span class="triage-btn-title" data-i18n="c0_btn_t"></span>
+            <span class="triage-btn-sub" data-i18n="c0_btn_s"></span>
+          </button>
+          <button type="button" class="triage-btn" data-case="1">
+            <span class="triage-btn-title" data-i18n="c1_btn_t"></span>
+            <span class="triage-btn-sub" data-i18n="c1_btn_s"></span>
+          </button>
+          <button type="button" class="triage-btn" data-case="2">
+            <span class="triage-btn-title" data-i18n="c2_btn_t"></span>
+            <span class="triage-btn-sub" data-i18n="c2_btn_s"></span>
+          </button>
+          <button type="button" class="triage-btn" data-case="3">
+            <span class="triage-btn-title" data-i18n="c3_btn_t"></span>
+            <span class="triage-btn-sub" data-i18n="c3_btn_s"></span>
+          </button>
+        </div>
+
+        <div class="triage-panel" id="triagePanel">
+          <span class="eyebrow" data-i18n="tri_panel_eye"></span>
+          <h3 id="triTitle"></h3>
+          <p id="triSummary"></p>
+          <ul class="step-list" id="triSteps"></ul>
+          <div class="doc-box">
+            <strong style="display:block; margin-bottom:4px;" data-i18n="tri_docs_lbl"></strong>
+            <span id="triDocs" style="color:var(--muted);"></span>
+          </div>
+          <a href="#contact" class="btn btn-primary" id="triActionBtn" data-i18n="tri_cta"></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Practice Areas -->
+  <section id="practice">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="srv_eye"></span>
+        <h2 data-i18n="srv_title"></h2>
+        <p data-i18n="srv_desc"></p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-num">01</div>
+          <h3 data-i18n="s1_title"></h3>
+          <p data-i18n="s1_desc"></p>
+          <ul>
+            <li data-i18n="s1_b1"></li>
+            <li data-i18n="s1_b2"></li>
+            <li data-i18n="s1_b3"></li>
+            <li data-i18n="s1_b4"></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-num">02</div>
+          <h3 data-i18n="s2_title"></h3>
+          <p data-i18n="s2_desc"></p>
+          <ul>
+            <li data-i18n="s2_b1"></li>
+            <li data-i18n="s2_b2"></li>
+            <li data-i18n="s2_b3"></li>
+            <li data-i18n="s2_b4"></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-num">03</div>
+          <h3 data-i18n="s3_title"></h3>
+          <p data-i18n="s3_desc"></p>
+          <ul>
+            <li data-i18n="s3_b1"></li>
+            <li data-i18n="s3_b2"></li>
+            <li data-i18n="s3_b3"></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-num">04</div>
+          <h3 data-i18n="s4_title"></h3>
+          <p data-i18n="s4_desc"></p>
+          <ul>
+            <li data-i18n="s4_b1"></li>
+            <li data-i18n="s4_b2"></li>
+            <li data-i18n="s4_b3"></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split-callout">
+        <div>
+          <strong style="font-size:16px; display:block; margin-bottom:4px;" data-i18n="cross_title"></strong>
+          <span style="font-size:14px; color:var(--muted);" data-i18n="cross_desc"></span>
+        </div>
+        <a href="https://cpconsultings.me" class="btn btn-outline" data-i18n="cross_btn"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Protocol -->
+  <section id="protocol">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="proc_eye"></span>
+        <h2 data-i18n="proc_title"></h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-num">01</div>
+          <h3 data-i18n="p1_t"></h3>
+          <p data-i18n="p1_d"></p>
+        </div>
+        <div class="card">
+          <div class="card-num">02</div>
+          <h3 data-i18n="p2_t"></h3>
+          <p data-i18n="p2_d"></p>
+        </div>
+        <div class="card">
+          <div class="card-num">03</div>
+          <h3 data-i18n="p3_t"></h3>
+          <p data-i18n="p3_d"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="faq_eye"></span>
+        <h2 data-i18n="faq_title"></h2>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary data-i18n="q1_t"></summary>
+          <p data-i18n="q1_d"></p>
+        </details>
+        <details>
+          <summary data-i18n="q2_t"></summary>
+          <p data-i18n="q2_d"></p>
+        </details>
+        <details>
+          <summary data-i18n="q3_t"></summary>
+          <p data-i18n="q3_d"></p>
+        </details>
+        <details>
+          <summary data-i18n="q4_t"></summary>
+          <p data-i18n="q4_d"></p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" style="border-bottom:none;">
+    <div class="container contact-grid">
+      <div>
+        <span class="eyebrow" data-i18n="cnt_eye"></span>
+        <h2 style="font-size:38px; margin-bottom:14px;" data-i18n="cnt_title"></h2>
+        <p style="color:var(--muted); margin-bottom:26px;" data-i18n="cnt_desc"></p>
+
+        <div class="info-item">
+          <div class="info-label" data-i18n="lbl_email"></div>
+          <div class="info-val"><a href="mailto:legal@cpconsultings.me">legal@cpconsultings.me</a></div>
+        </div>
+        <div class="info-item">
+          <div class="info-label" data-i18n="lbl_phone"></div>
+          <div class="info-val"><a href="tel:+27765368711">+27 76 536 8711</a></div>
+        </div>
+        <div class="info-item">
+          <div class="info-label" data-i18n="lbl_office"></div>
+          <div class="info-val">Worcester, 6850, Western Cape</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label" data-i18n="lbl_consult"></div>
+          <div class="info-val"><a href="https://cpconsultings.me">cpconsultings.me</a> (<a href="mailto:consulting@cpconsultings.me">consulting@cpconsultings.me</a>)</div>
+        </div>
+      </div>
+
+      <form id="legalForm">
+        <!-- Replace YOUR_LEGAL_WEB3FORMS_KEY with your free access key from web3forms.com -->
+        <input type="hidden" name="access_key" value="0c90376f-7fee-4b97-b4b6-6ebdf7e45caa" />
+        <input type="hidden" name="subject" value="New CP Attorneys Legal Instruction (law.cpconsultings.me)" />
+
+        <div class="field-row">
+          <div class="field">
+            <label for="name" data-i18n="f_name"></label>
+            <input id="name" name="name" type="text" required />
+          </div>
+          <div class="field">
+            <label for="phone" data-i18n="f_phone"></label>
+            <input id="phone" name="phone" type="tel" required />
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="email" data-i18n="f_email"></label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div class="field">
+            <label for="replyPref" data-i18n="f_pref"></label>
+            <select id="replyPref" name="preferred_contact">
+              <option value="WhatsApp">WhatsApp</option>
+              <option value="Phone Call">Phone Call / Telefoonoproep</option>
+              <option value="Email">Email / E-pos</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="topic" data-i18n="f_topic"></label>
+          <select id="topic" name="topic">
+            <option value="High Court & Liquidation Litigation" data-i18n="opt_0">High Court & Liquidation Litigation</option>
+            <option value="Creditor & Debtor Remedies" data-i18n="opt_1">Creditor & Debtor Remedies</option>
+            <option value="Commercial & Corporate Law" data-i18n="opt_2">Commercial & Corporate Law</option>
+            <option value="Deceased Estates & Trusts" data-i18n="opt_3">Deceased Estates & Trusts</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message" data-i18n="f_msg"></label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;" data-i18n="f_btn"></button>
+        <div class="form-status" id="formStatus"></div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 CP Attorneys (Chris Pretorius) • Worcester, Western Cape</span>
+      <div class="footer-links">
+        <a href="https://cpconsultings.me">CP Consulting (cpconsultings.me)</a>
+        <button type="button" id="openPopia" data-i18n="popia_link">POPIA & Legal Notice</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-bar">
+    <a href="https://wa.me/27765368711" target="_blank" rel="noopener" style="background:var(--accent); color:#fff;">WhatsApp</a>
+    <a href="tel:+27765368711" style="background:rgba(255,255,255,0.14); color:#fff;">+27 76 536 8711</a>
+    <a href="#contact" style="background:#fff; color:#0F172A;" data-i18n="mob_enq">Enquire</a>
+  </div>
+
+  <!-- POPIA Modal -->
+  <div class="modal-backdrop" id="popiaModal">
+    <div class="modal-box">
+      <h3 style="font-size:26px; margin-bottom:12px;" data-i18n="popia_title"></h3>
+      <p style="font-size:14px; color:var(--muted); margin-bottom:14px;" data-i18n="popia_p1"></p>
+      <p style="font-size:14px; color:var(--muted); margin-bottom:20px;" data-i18n="popia_p2"></p>
+      <button type="button" class="btn btn-primary" id="closePopia">Close</button>
+    </div>
+  </div>
+
+  <script>
+    const content = {
+      en: {
+        plain: {
+          div_consult: "← CP Consulting (Insolvency & Tax)",
+          div_law: "CP Attorneys (Legal Practice)",
+          loc_bar: "Worcester, Western Cape • +27 76 536 8711",
+          brand_sub: "Litigation • Insolvency Law • Commercial",
+          nav_triage: "Your Situation", nav_practice: "Areas of Law", nav_protocol: "How We Work", nav_faq: "FAQ", nav_contact: "Instruct Us",
+          hero_eye: "Worcester & Western Cape Attorneys",
+          hero_title: "Straightforward legal protection when business or court disputes arise.",
+          hero_desc: "Whether you have received a court summons, face a liquidation application, need to recover unpaid business debt, or want solid contracts in place, Chris Pretorius gives clear, practical legal representation.",
+          hero_cta1: "Discuss Your Legal Matter", hero_cta2: "WhatsApp Chris Directly",
+          crest_role: "Attorney • Worcester & Cape High Court", q_insolv: "Diploma in Insolvency Law", q_att: "Admitted Attorney",
+          crest_note: "Direct legal instructions: legal@cpconsultings.me",
+          tri_eye: "Quick Guidance", tri_title: "What legal issue are you dealing with?",
+          tri_desc: "Select the situation closest to yours to see how we step in and what documents help us get started.",
+          tri_panel_eye: "Recommended Action Plan", tri_docs_lbl: "Helpful documents to have ready:", tri_cta: "Get Help With This Matter →",
+          c0_btn_t: "Someone is applying to liquidate my company", c0_btn_s: "High Court liquidation papers or creditor pressure",
+          c1_btn_t: "A client or debtor owes my business money", c1_btn_s: "Unpaid invoices, letters of demand & estate claims",
+          c2_btn_t: "I need a contract checked or a dispute resolved", c2_btn_s: "Shareholder, lease, or sale-of-business agreements",
+          c3_btn_t: "Wills, trusts or winding up a family estate", c3_btn_s: "Protecting family assets and administering estates",
+          cases: [
+            {
+              title: "Responding to a Liquidation Application",
+              summary: "When a creditor or liquidator serves High Court papers to liquidate your company, deadlines are tight. We review whether to oppose the application or manage an orderly, unopposed wind-up while keeping creditors informed.",
+              steps: ["Urgently check the Cape High Court hearing date and notice deadlines.", "Assess whether the company has a valid defence or should not oppose.", "Communicate formally with creditors and the appointed liquidator."],
+              docs: "Notice of Motion, founding affidavit, CIPC registration certificate, and recent creditor correspondence."
+            },
+            {
+              title: "Recovering Money & Proving Creditor Claims",
+              summary: "When a customer stops paying—or enters liquidation—acting early puts you ahead of other creditors.",
+              steps: ["Issue a formal Attorney's Letter of Demand or Section 345 statutory notice.", "Negotiate a binding Acknowledgement of Debt or payment plan.", "If the debtor is liquidated, prepare and lodge your formal Proof of Claim."],
+              docs: "Signed quotes or contracts, unpaid invoices, delivery notes, and payment reminders."
+            },
+            {
+              title: "Commercial Contracts & Director Protection",
+              summary: "Clear written agreements prevent expensive courtroom battles later. We draft, review, and enforce business contracts across the Boland and Western Cape.",
+              steps: ["Review key terms, personal suretyships, and exit clauses in plain English.", "Advise directors on avoiding personal liability during financial distress.", "Enforce or defend breach-of-contract claims in court."],
+              docs: "Draft agreement, existing MOI or shareholder agreement, and email correspondence."
+            },
+            {
+              title: "Wills, Trusts & Deceased Estates",
+              summary: "We help families and business owners ensure their assets pass smoothly to the next generation without unnecessary delays.",
+              steps: ["Draft a clear, valid Will aligned with your business and family structures.", "Register and administer deceased estates with the Master of the High Court.", "Structure family or business trusts for long-term asset protection."],
+              docs: "ID copies, marriage certificate, property title deeds, and a list of major assets."
+            }
+          ],
+          srv_eye: "Areas of Legal Practice", srv_title: "Focused legal support across four core areas",
+          srv_desc: "Practical courtroom and commercial experience combined with deep specialist knowledge of South African insolvency law.",
+          s1_title: "High Court & Insolvency Litigation", s1_desc: "Representation in urgent and opposed liquidation applications and disputes with liquidators.",
+          s1_b1: "Cape High Court & Magistrate's Court motion proceedings", s1_b2: "Opposed and unopposed liquidation applications",
+          s1_b3: "Representing companies and directors in liquidator disputes", s1_b4: "Formal notices to creditors and affected parties",
+          s2_title: "Creditor & Debtor Remedies", s2_desc: "Protecting your business when invoices go unpaid or when a debtor becomes insolvent.",
+          s2_b1: "Formal letters of demand & Section 345 notices", s2_b2: "Preparing and proving creditor claims in insolvent estates",
+          s2_b3: "Settlement agreements & acknowledgements of debt", s2_b4: "Defending unjustified debt claims",
+          s3_title: "Commercial & Corporate Law", s3_desc: "Clear contracts and sound governance advice for business owners and directors.",
+          s3_b1: "Shareholder, partnership & sale-of-business agreements", s3_b2: "Director fiduciary duty & personal liability advice",
+          s3_b3: "Commercial lease & supply contract reviews",
+          s4_title: "Deceased Estates & Trusts", s4_desc: "Orderly estate administration and asset structuring for individuals and families.",
+          s4_b1: "Drafting of Wills and estate planning", s4_b2: "Master of the High Court deceased estate administration",
+          s4_b3: "Trust deed drafting and trustee compliance",
+          cross_title: "Need voluntary company wind-up administration, SARS tax help, or accounting?",
+          cross_desc: "Visit our sister Consulting website for CIPC/CM100 filings, voluntary liquidation administration, and tax compliance.",
+          cross_btn: "Visit CP Consulting →",
+          proc_eye: "How We Work", proc_title: "Three simple steps from first call to resolution",
+          p1_t: "1. Honest Case Review", p1_d: "We read your documents, explain your exact legal position in plain language, and outline realistic options.",
+          p2_t: "2. Clear Action & Fees", p2_d: "You receive a transparent fee structure before we draft court papers, notices, or formal agreements.",
+          p3_t: "3. Direct Representation", p3_d: "Chris handles negotiations, filings, and court appearances personally—keeping you updated at every milestone.",
+          faq_eye: "Common Questions", faq_title: "Plain answers to everyday legal worries",
+          q1_t: "What happens if a creditor serves liquidation papers on my company?",
+          q1_d: "Do not ignore the court date. Bring us the papers immediately so we can check whether the claim is disputed or whether an unopposed wind-up and formal notice to creditors is the safest path.",
+          q2_t: "Can directors be held personally liable for company debts?",
+          q2_d: "Generally a Pty Ltd is a separate legal entity, unless you signed personal suretyships or traded recklessly while insolvent. Getting early legal advice protects you from missteps.",
+          q3_t: "Do I have to travel to Cape Town for High Court matters?",
+          q3_d: "No. You can consult with us right here in Worcester or via WhatsApp/video call, and we coordinate High Court filings and appearances in Cape Town on your behalf.",
+          q4_t: "What is the difference between CP Attorneys and CP Consulting?",
+          q4_d: "CP Attorneys handles formal legal representation, court litigation, contracts, and legal notices (legal@cpconsultings.me). CP Consulting handles commercial accounting, SARS tax compliance, and voluntary CIPC wind-up administration (consulting@cpconsultings.me).",
+          cnt_eye: "Legal Chambers", cnt_title: "Send a confidential enquiry",
+          cnt_desc: "Share a brief outline of your matter or any upcoming court date. We respond promptly by your preferred method.",
+          lbl_email: "Legal Practice Email", lbl_phone: "Telephone & WhatsApp", lbl_office: "Worcester Office", lbl_consult: "Consulting Division",
+          f_name: "Your Name / Company Name", f_phone: "Phone / WhatsApp Number", f_email: "Email Address", f_pref: "Preferred Reply Method",
+          f_topic: "Area of Law", f_msg: "Tell us what happened & any deadlines", f_btn: "Send to legal@cpconsultings.me",
+          opt_0: "High Court & Liquidation Litigation", opt_1: "Creditor & Debtor Remedies", opt_2: "Commercial & Corporate Law", opt_3: "Deceased Estates & Trusts",
+          mob_enq: "Enquire", popia_link: "POPIA & Legal Notice",
+          popia_title: "Confidentiality & POPIA Notice",
+          popia_p1: "Information submitted through law.cpconsultings.me is used strictly to assess your legal enquiry and communicate with you in accordance with the Protection of Personal Information Act (POPIA).",
+          popia_p2: "Submitting an enquiry form does not by itself create an attorney-client mandate until confirmed in writing by Chris Pretorius."
+        },
+        formal: {
+          div_consult: "← CP Consulting (Insolvency & Tax)",
+          div_law: "CP Attorneys (Legal Practice)",
+          loc_bar: "Worcester, Western Cape • +27 76 536 8711",
+          brand_sub: "Litigation • Insolvency Law • Commercial",
+          nav_triage: "Matter Assessment", nav_practice: "Practice Areas", nav_protocol: "Mandate Protocol", nav_faq: "Guidance", nav_contact: "Instruct Chambers",
+          hero_eye: "Attorneys & Commercial Litigators",
+          hero_title: "Authoritative representation in High Court, insolvency, and commercial litigation.",
+          hero_desc: "Chris Pretorius Attorneys represents corporate entities, directors, creditors, and private clients throughout the Western Cape in insolvency proceedings, liquidator disputes, contractual enforcement, and estate administration.",
+          hero_cta1: "Submit Legal Instruction", hero_cta2: "WhatsApp Chambers",
+          crest_role: "Attorney • Worcester & Cape High Court", q_insolv: "Diploma in Insolvency Law", q_att: "Admitted Attorney",
+          crest_note: "Formal instructions: legal@cpconsultings.me",
+          tri_eye: "Instruction Routing", tri_title: "Select the nature of your legal instruction",
+          tri_desc: "Choose the relevant legal category below to review our procedural approach and required documentation.",
+          tri_panel_eye: "Procedural Protocol", tri_docs_lbl: "Required supporting documentation:", tri_cta: "Instruct on This Matter →",
+          c0_btn_t: "Liquidation Applications & Liquidator Disputes", c0_btn_s: "High Court motion proceedings & statutory notices",
+          c1_btn_t: "Creditor Enforcement & Insolvent Estate Claims", c1_btn_s: "Section 345 demands, recoveries & proof of claims",
+          c2_btn_t: "Commercial Contracts & Corporate Governance", c2_btn_s: "Shareholder agreements, fiduciary duties & breach litigation",
+          c3_btn_t: "Testamentary Instruments, Trusts & Estates", c3_btn_s: "Master of the High Court administration & trust law",
+          cases: [
+            {
+              title: "High Court Insolvency & Liquidation Proceedings",
+              summary: "Where a winding-up application has been issued out of the High Court, immediate procedural evaluation is essential to determine whether opposition is warranted or whether orderly non-opposition and creditor notification should be executed.",
+              steps: ["Examine the Notice of Motion, founding papers, and dies induciae.", "Advise the board on the merits of opposition versus formal non-opposition.", "Issue statutory notices to creditors and liaise with the appointed liquidator."],
+              docs: "High Court Notice of Motion, founding affidavit, CIPC disclosure certificate, and creditor schedules."
+            },
+            {
+              title: "Creditor Recoveries & Proof of Claims",
+              summary: "Swift statutory enforcement preserves creditor priority and establishes formal locus standi in insolvent estates.",
+              steps: ["Serve formal demands and Section 345(1)(a) notices under the Companies Act.", "Draft enforceable Acknowledgements of Debt or institute action proceedings.", "Compile and lodge formal Proof of Claim affidavits at creditor meetings."],
+              docs: "Executed agreements, tax invoices, delivery records, and demand correspondence."
+            },
+            {
+              title: "Commercial Drafting & Director Fiduciary Counsel",
+              summary: "Rigorous contractual drafting and statutory compliance counsel to mitigate commercial and personal liability exposure.",
+              steps: ["Draft and vet bespoke commercial, shareholder, and sale-of-business agreements.", "Advise directors on Section 22 reckless trading and personal suretyship risks.", "Prosecute or defend contractual disputes in the High Court and Magistrate's Court."],
+              docs: "Memorandum of Incorporation, existing contracts, board minutes, and correspondence."
+            },
+            {
+              title: "Deceased Estates & Fiduciary Trust Structures",
+              summary: "Comprehensive legal administration of deceased estates and fiduciary structuring in compliance with the Administration of Estates Act.",
+              steps: ["Draft valid testamentary instruments aligned with corporate succession plans.", "Report and administer estates before the Master of the High Court.", "Establish and amend inter-vivos and testamentary trust deeds."],
+              docs: "Identity documents, ante-nuptial contracts, title deeds, and asset schedules."
+            }
+          ],
+          srv_eye: "Practice Disciplines", srv_title: "Core areas of legal representation",
+          srv_desc: "Rigorous litigation and commercial counsel underpinned by specialist qualifications in South African insolvency law.",
+          s1_title: "High Court & Insolvency Litigation", s1_desc: "Appearance and representation in opposed and unopposed winding-up applications and liquidator litigation.",
+          s1_b1: "Western Cape High Court & Magistrate's Court motion practice", s1_b2: "Opposed and unopposed liquidation applications",
+          s1_b3: "Litigation involving appointed liquidators and trustees", s1_b4: "Formal statutory notifications to creditors",
+          s2_title: "Creditor & Debtor Remedies", s2_desc: "Enforcement of commercial obligations and statutory representation in insolvent estates.",
+          s2_b1: "Letters of demand & Section 345 statutory notices", s2_b2: "Proof of claim preparation and interrogation attendance",
+          s2_b3: "Settlement agreements & liquid document recoveries", s2_b4: "Defence of disputed commercial claims",
+          s3_title: "Commercial & Corporate Law", s3_desc: "Drafting, vetting, and enforcement of binding commercial instruments.",
+          s3_b1: "Shareholder, partnership & sale-of-business agreements", s3_b2: "Director fiduciary duties & personal liability counsel",
+          s3_b3: "Commercial lease & supply agreement drafting",
+          s4_title: "Deceased Estates & Trusts", s4_desc: "Fiduciary administration and testamentary planning for private and commercial clients.",
+          s4_b1: "Testamentary drafting & succession structuring", s4_b2: "Master of the High Court estate administration",
+          s4_b3: "Trust deed drafting and fiduciary governance",
+          cross_title: "Require voluntary CIPC wind-up administration, SARS tax compliance, or accounting advisory?",
+          cross_desc: "Consult our dedicated advisory division for voluntary CM100 resolutions, tax clearances, and commercial accounting.",
+          cross_btn: "Proceed to CP Consulting →",
+          proc_eye: "Mandate Protocol", proc_title: "Procedural stages of engagement",
+          p1_t: "01. Merits & Statutory Assessment", p1_d: "Comprehensive evaluation of pleadings, contracts, and statutory deadlines to formulate a clear legal strategy.",
+          p2_t: "02. Mandate & Pleadings", p2_d: "Upon formal mandate confirmation, we draft affidavits, notices, or agreements and attend to court service and filing.",
+          p3_t: "03. Appearance & Resolution", p3_d: "We conduct settlement negotiations or prosecute and defend proceedings through to final order.",
+          faq_eye: "Procedural Notes", faq_title: "Frequently addressed legal questions",
+          q1_t: "What is the immediate procedure upon service of a liquidation application?",
+          q1_d: "Strict dies induciae govern High Court applications. Forward the Notice of Motion immediately so we can evaluate prospects of opposition or manage formal non-opposition and creditor notifications.",
+          q2_t: "When does personal liability attach to company directors?",
+          q2_d: "While a company possesses separate juristic personality, personal exposure may arise under personal suretyships or Section 22 of the Companies Act where trading continues recklessly during insolvency.",
+          q3_t: "How are Western Cape High Court matters managed from Worcester?",
+          q3_d: "Consultations and drafting are conducted directly from our Worcester chambers, with correspondent and counsel coordination in Cape Town for High Court appearances.",
+          q4_t: "How are legal instructions separated from consulting mandates?",
+          q4_d: "CP Attorneys (legal@cpconsultings.me) executes reserved legal work, litigation, and formal legal representation. CP Consulting (consulting@cpconsultings.me) executes accounting, tax compliance, and administrative wind-up support.",
+          cnt_eye: "Chambers Contact", cnt_title: "Submit a confidential instruction",
+          cnt_desc: "Provide a concise summary of the dispute, transaction, or court deadline below.",
+          lbl_email: "Legal Practice Email", lbl_phone: "Telephone & WhatsApp", lbl_office: "Worcester Chambers", lbl_consult: "Advisory Division",
+          f_name: "Full Name / Corporate Entity", f_phone: "Telephone / WhatsApp", f_email: "Email Address", f_pref: "Preferred Communication",
+          f_topic: "Practice Discipline", f_msg: "Summary of Facts & Relevant Court Dates", f_btn: "Transmit to legal@cpconsultings.me",
+          opt_0: "High Court & Liquidation Litigation", opt_1: "Creditor & Debtor Remedies", opt_2: "Commercial & Corporate Law", opt_3: "Deceased Estates & Trusts",
+          mob_enq: "Instruct", popia_link: "POPIA & Regulatory Notice",
+          popia_title: "Confidentiality & POPIA Compliance",
+          popia_p1: "All personal information transmitted via law.cpconsultings.me is processed strictly for conflict checks, legal assessment, and client correspondence in compliance with the Protection of Personal Information Act (POPIA).",
+          popia_p2: "Transmission of an online enquiry does not establish a formal attorney-client mandate until accepted in writing by Chris Pretorius."
+        }
+      },
+      af: {
+        plain: {
+          div_consult: "← CP Consulting (Insolvensie & Belasting)",
+          div_law: "CP Prokureurs (Regspraktyk)",
+          loc_bar: "Worcester, Wes-Kaap • +27 76 536 8711",
+          brand_sub: "Litigasie • Insolvensiereg • Kommersieel",
+          nav_triage: "U Situasie", nav_practice: "Regsgebiede", nav_protocol: "Hoe Ons Werk", nav_faq: "Vrae", nav_contact: "Kontak Ons",
+          hero_eye: "Worcester & Wes-Kaap Prokureurs",
+          hero_title: "Duidelike regsbeskerming wanneer sake- of hofgeskille opduik.",
+          hero_desc: "Of u 'n hofdagvaarding ontvang het, 'n likwidasie-aansoek in die gesig staar, uitstaande skuld wil verhaal, of waterdigte kontrakte benodig — Chris Pretorius bied praktiese, verstaanbare regsverteenwoordiging.",
+          hero_cta1: "Bespreek U Regsaak", hero_cta2: "WhatsApp Chris Direk",
+          crest_role: "Prokureur • Worcester & Kaapse Hooggeregshof", q_insolv: "Diploma in Insolvensiereg", q_att: "Toegelate Prokureur",
+          crest_note: "Direkte regsopdragte: legal@cpconsultings.me",
+          tri_eye: "Vinnige Riglyne", tri_title: "Met watter regsvraagstuk sit u tans?",
+          tri_desc: "Kies die situasie wat die naaste aan u s'n is om te sien hoe ons help en watter dokumente nuttig is.",
+          tri_panel_eye: "Aanbevole Stappe", tri_docs_lbl: "Nuttige dokumente om gereed te hê:", tri_cta: "Kry Hulp Hiermee →",
+          c0_btn_t: "Iemand doen aansoek om my maatskappy te likwideer", c0_btn_s: "Hooggeregshof-stukke of druk van skuldeisers",
+          c1_btn_t: "'n Kliënt of skuldenaar skuld my besigheid geld", c1_btn_s: "Onbetaalde fakture, aanmanings & boedeleise",
+          c2_btn_t: "Ek wil 'n kontrak laat nagaan of 'n dispuut oplos", c2_btn_s: "Aandeelhouers-, huur- of verkoopooreenkomste",
+          c3_btn_t: "Testamente, trusts of bereddering van 'n boedel", c3_btn_s: "Beskerming van familiebates en boedeladministrasie",
+          cases: [
+            {
+              title: "Reaksie op 'n Likwidasie-aansoek",
+              summary: "Wanneer 'n skuldeiser of likwidateur Hooggeregshof-stukke beteken om u maatskappy te likwideer, is spertye streng. Ons kyk of u die aansoek moet opponeer of 'n ordelike, ongeopponeerde sluiting moet hanteer.",
+              steps: ["Kontroleer dadelik die Kaapse Hooggeregshof se hofdatum en spertye.", "Bepaal of daar 'n geldige verweer is en stel skuldeisers betyds in kennis.", "Tree formeel op namens die maatskappy teenoor skuldeisers en die likwidateur."],
+              docs: "Kennisgewing van Mosie, funderende eedsverklaring, CIPC-registrasie en skuldeiser-korrespondensie."
+            },
+            {
+              title: "Invordering van Skuld & Eise in Insolvente Boedels",
+              summary: "Wanneer 'n kliënt ophou betaal — of gelikwideer word — plaas vinnige optrede u voor ander skuldeisers.",
+              steps: ["Stuur 'n formele Prokureursaanmaning of Artikel 345-kennisgewing.", "Onderhandel 'n bindende skulderkenning of afbetalingsooreenkoms.", "Indien die skuldenaar gelikwideer is, stel ons u formele eisdokumente op."],
+              docs: "Getekende kwotasies of kontrakte, onbetaalde fakture en afleweringsnotas."
+            },
+            {
+              title: "Kommersiële Kontrakte & Direkteursbeskerming",
+              summary: "Duidelike skriftelike ooreenkomste voorkom duur hofsake later. Ons stel besigheidskontrakte op, hersien dit en dwing dit af.",
+              steps: ["Hersien sleutelklousules en persoonlike borgstellings in duidelike taal.", "Adviseer direkteure om persoonlike aanspreeklikheid te vermy.", "Dwing kontrakbreuk af of verdedig eise in die hof."],
+              docs: "Konsepooreenkoms, bestaande MOI of aandeelhouersooreenkoms en e-posse."
+            },
+            {
+              title: "Testamente, Trusts & Bestorwe Boedels",
+              summary: "Ons help families en sake-eienaars om bates sonder onnodige vertragings aan die volgende geslag oor te dra.",
+              steps: ["Stel 'n geldige Testament op wat by u besigheid en gesin pas.", "Beredder bestorwe boedels by die Meester van die Hooggeregshof.", "Struktureer familie- of besigheidstrusts vir langtermyn batebeskerming."],
+              docs: "ID-afskrifte, huweliksertifikaat, titelaktes en 'n lys van bates."
+            }
+          ],
+          srv_eye: "Regsgebiede", srv_title: "Gefokusde regsondersteuning oor vier kernareas",
+          srv_desc: "Praktiese hof- en kommersiële ervaring gekombineer met gespesialiseerde kennis van Suid-Afrikaanse insolvensiereg.",
+          s1_title: "Hooggeregshof & Insolvensielitigasie", s1_desc: "Verteenwoordiging in dringende en geopponeerde likwidasie-aansoeke en dispute met likwidateurs.",
+          s1_b1: "Kaapse Hooggeregshof & Landdroshof mosieverrigtinge", s1_b2: "Geopponeerde en ongeopponeerde likwidasie-aansoeke",
+          s1_b3: "Verteenwoordiging van maatskappye in likwidateurdispute", s1_b4: "Formele kennisgewings aan skuldeisers en belanghebbendes",
+          s2_title: "Skuldeiser & Skuldenaar Remedies", s2_desc: "Beskerming van u besigheid wanneer fakture onbetaald bly of 'n skuldenaar insolvent raak.",
+          s2_b1: "Formele aanmanings & Artikel 345-kennisgewings", s2_b2: "Opstel en bewys van eise in insolvente boedels",
+          s2_b3: "Skikkingsooreenkomste & skulderkennings", s2_b4: "Verdediging van ongegronde skuldeise",
+          s3_title: "Kommersiële & Maatskappyreg", s3_desc: "Duidelike kontrakte en gesonde advies vir sake-eienaars en direkteure.",
+          s3_b1: "Aandeelhouers-, vennootskaps- & verkoopooreenkomste", s3_b2: "Advies oor direkteurspligte & persoonlike aanspreeklikheid",
+          s3_b3: "Kommersiële huur- & verskaffingskontrakte",
+          s4_title: "Bestorwe Boedels & Trusts", s4_desc: "Ordelike boedelbereddering en batestrukturering vir individue en families.",
+          s4_b1: "Opstel van Testamente en boedelbeplanning", s4_b2: "Meester van die Hooggeregshof boedeladministrasie",
+          s4_b3: "Trustaktes en trustee-nakoming",
+          cross_title: "Soek u vrywillige CIPC-likwidasie, SAID-belastinghulp of rekeningkunde?",
+          cross_desc: "Besoek ons Konsultasie-webwerf vir CIPC/CM100-indienings, vrywillige sluitings en belastingnakoming.",
+          cross_btn: "Gaan na CP Consulting →",
+          proc_eye: "Hoe Ons Werk", proc_title: "Drie eenvoudige stappe van eerste kontak tot oplossing",
+          p1_t: "1. Eerlike Saakoorsig", p1_d: "Ons lees u dokumente, verduidelik u regsposisie in gewone taal en bespreek realistiese opsies.",
+          p2_t: "2. Duidelike Plan & Fooie", p2_d: "U ontvang 'n deursigtige fooistruktuur voordat ons hofstukke, kennisgewings of kontrakte opstel.",
+          p3_t: "3. Direkte Verteenwoordiging", p3_d: "Chris hanteer onderhandelinge, indienings en hofverskynings persoonlik en hou u deurlopend op hoogte.",
+          faq_eye: "Algemene Vrae", faq_title: "Duidelike antwoorde op alledaagse regsvrae",
+          q1_t: "Wat gebeur as 'n skuldeiser likwidasie-stukke op my maatskappy beteken?",
+          q1_d: "Moenie die hofdatum ignoreer nie. Bring die stukke dadelik sodat ons kan bepaal of die eis betwis word en hoe ons skuldeisers formeel in kennis stel.",
+          q2_t: "Kan direkteure persoonlik aanspreeklik gehou word vir maatskappyskuld?",
+          q2_d: "'n Edms Bpk is 'n aparte regspersoon, tensy u persoonlike borg geteken het of roekeloos handel gedryf het terwyl die maatskappy insolvent was. Vroeë regsadvies beskerm u.",
+          q3_t: "Moet ek Kaapstad toe ry vir Hooggeregshof-sake?",
+          q3_d: "Nee. U konsulteer met ons hier in Worcester of via WhatsApp/video-oproep, en ons koördineer Hooggeregshof-indienings en verskynings in Kaapstad namens u.",
+          q4_t: "Wat is die verskil tussen CP Prokureurs en CP Consulting?",
+          q4_d: "CP Prokureurs hanteer formele regsverteenwoordiging, hoflitigasie, kontrakte en regskennisgewings (legal@cpconsultings.me). CP Consulting hanteer rekeningkunde, SAID-belasting en vrywillige CIPC-sluitings (consulting@cpconsultings.me).",
+          cnt_eye: "Regskantoor", cnt_title: "Stuur 'n vertroulike navraag",
+          cnt_desc: "Deel 'n kort opsomming van u saak of enige naderende hofdatum. Ons reageer spoedig volgens u voorkeur.",
+          lbl_email: "Regspraktyk E-pos", lbl_phone: "Telefoon & WhatsApp", lbl_office: "Worcester Kantoor", lbl_consult: "Konsultasie-afdeling",
+          f_name: "U Naam / Maatskappynaam", f_phone: "Telefoon / WhatsApp Nommer", f_email: "E-posadres", f_pref: "Verkose Terugvoermetode",
+          f_topic: "Regsgebied", f_msg: "Vertel ons wat gebeur het & enige spertye", f_btn: "Stuur na legal@cpconsultings.me",
+          opt_0: "Hooggeregshof & Likwidasielitigasie", opt_1: "Skuldeiser & Skuldenaar Remedies", opt_2: "Kommersiële & Maatskappyreg", opt_3: "Bestorwe Boedels & Trusts",
+          mob_enq: "Navraag", popia_link: "POPIA & Regskennisgewing",
+          popia_title: "Vertroulikheid & POPIA-kennisgewing",
+          popia_p1: "Inligting wat via law.cpconsultings.me ingedien word, word streng gebruik om u regsnavraag te evalueer en met u te kommunikeer ooreenkomstig POPIA.",
+          popia_p2: "Die indiening van 'n aanlyn navraag skep nie op sigself 'n prokureur-kliënt mandaat totdat dit skriftelik deur Chris Pretorius bevestig is nie."
+        },
+        formal: {
+          div_consult: "← CP Consulting (Insolvensie & Belasting)",
+          div_law: "CP Prokureurs (Regspraktyk)",
+          loc_bar: "Worcester, Wes-Kaap • +27 76 536 8711",
+          brand_sub: "Litigasie • Insolvensiereg • Kommersieel",
+          nav_triage: "Saakbepaling", nav_practice: "Regsgebiede", nav_protocol: "Mandaatprotokol", nav_faq: "Riglyne", nav_contact: "Gee Opdrag",
+          hero_eye: "Prokureurs & Kommersiële Litigeerders",
+          hero_title: "Doeltreffende regsverteenwoordiging in Hooggeregshof-, insolvensie- en kommersiële litigasie.",
+          hero_desc: "Chris Pretorius Prokureurs verteenwoordig regspersone, direkteure, skuldeisers en privaatkliënte regoor die Wes-Kaap in insolvensieverrigtinge, likwidateurdispute, kontrakafdwinging en boedelbereddering.",
+          hero_cta1: "Dien Regsopdrag In", hero_cta2: "WhatsApp Kantoor",
+          crest_role: "Prokureur • Worcester & Kaapse Hooggeregshof", q_insolv: "Diploma in Insolvensiereg", q_att: "Toegelate Prokureur",
+          crest_note: "Formele opdragte: legal@cpconsultings.me",
+          tri_eye: "Opdragroetering", tri_title: "Kies die aard van u regsopdrag",
+          tri_desc: "Kies die toepaslike regskategorie hieronder om ons prosedurele benadering en vereiste dokumentasie te besigtig.",
+          tri_panel_eye: "Prosedurele Protokol", tri_docs_lbl: "Vereiste stawende dokumentasie:", tri_cta: "Gee Opdrag Hieroor →",
+          c0_btn_t: "Likwidasie-aansoeke & Likwidateurdispute", c0_btn_s: "Hooggeregshof mosieverrigtinge & statutêre kennisgewings",
+          c1_btn_t: "Skuldeiser-afdwinging & Insolvente Boedeleise", c1_btn_s: "Artikel 345-aanmanings, verhalings & bewys van eise",
+          c2_btn_t: "Kommersiële Kontrakte & Korporatiewe Bestuur", c2_btn_s: "Aandeelhouersooreenkomste, fidusiêre pligte & kontrakbreuk",
+          c3_btn_t: "Testamente, Trusts & Bestorwe Boedels", c3_btn_s: "Meester van die Hooggeregshof administrasie & trustreg",
+          cases: [
+            {
+              title: "Hooggeregshof Insolvensie- & Likwidasieverrigtinge",
+              summary: "Waar 'n likwidasie-aansoek uit die Hooggeregshof uitgereik is, is onmiddellike prosedurele evaluering noodsaaklik om te bepaal of opponering geregverdig is dan wel ordelike nie-opponering en skuldeiser-kennisgewing.",
+              steps: ["Ondersoek die Kennisgewing van Mosie, funderende stukke en dies induciae.", "Adviseer die direksie oor meriete van opponering teenoor nie-opponering.", "Reik statutêre kennisgewings aan skuldeisers uit en skakel met die likwidateur."],
+              docs: "Hooggeregshof Kennisgewing van Mosie, funderende eedsverklaring, CIPC-sertifikaat en skuldeiserskedules."
+            },
+            {
+              title: "Skuldeiser-verhalings & Bewys van Eise",
+              summary: "Spoedige statutêre afdwinging beskerm skuldeiser-regte en vestig formele locus standi in insolvente boedels.",
+              steps: ["Beteken formele aanmanings en Artikel 345(1)(a)-kennisgewings ingevolge die Maatskappywet.", "Stel afdwingbare Skulderkennings op of stel aksieverrigtinge in.", "Stel formele Bewys van Eis-verklarings op vir skuldeisersvergaderings."],
+              docs: "Getekende ooreenkomste, belastingfakture, afleweringsrekords en aanmanings."
+            },
+            {
+              title: "Kommersiële Opstelwerk & Direkteurs-fidusiêre Advies",
+              summary: "Grondige kontraktuele opstelwerk en statutêre nakomingsadvies om kommersiële en persoonlike aanspreeklikheid te beperk.",
+              steps: ["Stel pasgemaakte kommersiële, aandeelhouers- en verkoopooreenkomste op.", "Adviseer direkteure oor Artikel 22 roekelose handeldryf en borgstellings.", "Voer of verdedig kontraktuele geskille in die Hooggeregshof en Landdroshof."],
+              docs: "Akte van Oprigting (MOI), bestaande kontrakte, direksienotules en korrespondensie."
+            },
+            {
+              title: "Bestorwe Boedels & Fidusiêre Truststrukture",
+              summary: "Omvattende regsadministrasie van bestorwe boedels en truststrukturering ingevolge die Boedelwet.",
+              steps: ["Stel geldige testamente op in ooreenstemming met korporatiewe opvolgplanne.", "Rapporteer en beredder boedels by die Meester van die Hooggeregshof.", "Vestig en wysig inter-vivos en testamentêre trustaktes."],
+              docs: "Identiteitsdokumente, huweliksvoorwaardekontrakte, titelaktes en bateskedules."
+            }
+          ],
+          srv_eye: "Praktykgebiede", srv_title: "Kerngebiede van regsverteenwoordiging",
+          srv_desc: "Doelgerigte litigasie en kommersiële regsadvies gerugsteun deur gespesialiseerde kwalifikasies in Suid-Afrikaanse insolvensiereg.",
+          s1_title: "Hooggeregshof & Insolvensielitigasie", s1_desc: "Verskyning en verteenwoordiging in geopponeerde en ongeopponeerde likwidasie-aansoeke en likwidateurlitigasie.",
+          s1_b1: "Wes-Kaapse Hooggeregshof & Landdroshof mosiepraktyk", s1_b2: "Geopponeerde en ongeopponeerde likwidasie-aansoeke",
+          s1_b3: "Litigasie waarby aangestelde likwidateurs betrokke is", s1_b4: "Formele statutêre kennisgewings aan skuldeisers",
+          s2_title: "Skuldeiser & Skuldenaar Remedies", s2_desc: "Afdwinging van kommersiële verpligtinge en statutêre verteenwoordiging in insolvente boedels.",
+          s2_b1: "Aanmanings & Artikel 345 statutêre kennisgewings", s2_b2: "Voorbereiding van eise en bywoning van ondervragings",
+          s2_b3: "Skikkingsooreenkomste & likiede dokument-verhalings", s2_b4: "Verdediging van betwiste kommersiële eise",
+          s3_title: "Kommersiële & Maatskappyreg", s3_desc: "Opstel, hersiening en afdwinging van bindende kommersiële instrumente.",
+          s3_b1: "Aandeelhouers-, vennootskaps- & verkoopooreenkomste", s3_b2: "Direkteurs-fidusiêre pligte & persoonlike aanspreeklikheid",
+          s3_b3: "Opstel van kommersiële huur- & verskaffingskontrakte",
+          s4_title: "Bestorwe Boedels & Trusts", s4_desc: "Fidusiêre administrasie en testamentêre beplanning vir privaat- en sakekliënte.",
+          s4_b1: "Testamentêre opstelwerk & opvolgstrukturering", s4_b2: "Meester van die Hooggeregshof boedeladministrasie",
+          s4_b3: "Opstel van trustaktes en fidusiêre bestuur",
+          cross_title: "Benodig u vrywillige CIPC-likwidasie, SAID-belastingnakoming of rekeningkundige advies?",
+          cross_desc: "Raadpleeg ons toegewyde adviesafdeling vir vrywillige CM100-resolusies, belastingklarings en rekeningkunde.",
+          cross_btn: "Gaan na CP Consulting →",
+          proc_eye: "Mandaatprotokol", proc_title: "Prosedurele fases van opdraguitvoering",
+          p1_t: "01. Meriete & Statutêre Evaluering", p1_d: "Grondige ondersoek van pleitstukke, kontrakte en statutêre spertye om 'n duidelike regstrategie te formuleer.",
+          p2_t: "02. Mandaat & Pleitstukke", p2_d: "Na skriftelike mandaatbevestiging stel ons eedsverklarings, kennisgewings of kontrakte op en hanteer hofindiening.",
+          p3_t: "03. Verskyning & Afhandeling", p3_d: "Ons voer skikkingsonderhandelinge of voer en verdedig verrigtinge tot finale hofbevel.",
+          faq_eye: "Prosedurele Notas", faq_title: "Gereelde regsvrae",
+          q1_t: "Wat is die onmiddellike prosedure by betekening van 'n likwidasie-aansoek?",
+          q1_d: "Streng dies induciae geld by Hooggeregshof-aansoeke. Stuur die Kennisgewing van Mosie onmiddellik sodat ons opponering teenoor nie-opponering en skuldeiser-kennisgewings kan evalueer.",
+          q2_t: "Wanneer ontstaan persoonlike aanspreeklikheid vir maatskappydirekteure?",
+          q2_d: "Hoewel 'n maatskappy aparte regspersoonlikheid geniet, kan persoonlike blootstelling ontstaan ingevolge borgstellings of Artikel 22 van die Maatskappywet by roekelose handeldryf.",
+          q3_t: "Hoe word Wes-Kaapse Hooggeregshof-sake vanaf Worcester bestuur?",
+          q3_d: "Konsultasies en opstelwerk geskied vanuit ons Worcester-kantoor, met korrespondent- en advokaat-koördinering in Kaapstad vir Hooggeregshof-verskynings.",
+          q4_t: "Hoe word regsopdragte geskei van konsultasiemandate?",
+          q4_d: "CP Prokureurs (legal@cpconsultings.me) behartig gereserveerde regswerk, litigasie en formele regsverteenwoordiging. CP Consulting (consulting@cpconsultings.me) behartig rekeningkunde, belasting en administratiewe sluitings.",
+          cnt_eye: "Kantoor Kontak", cnt_title: "Dien 'n vertroulike opdrag in",
+          cnt_desc: "Voorsien 'n beknopte opsomming van die dispuut, transaksie of hofdatum hieronder.",
+          lbl_email: "Regspraktyk E-pos", lbl_phone: "Telefoon & WhatsApp", lbl_office: "Worcester Kantoor", lbl_consult: "Adviesafdeling",
+          f_name: "Volle Naam / Regspersoon", f_phone: "Telefoon / WhatsApp", f_email: "E-posadres", f_pref: "Verkose Kommunikasie",
+          f_topic: "Praktykgebied", f_msg: "Opsomming van Feite & Relevante Hofdatums", f_btn: "Stuur na legal@cpconsultings.me",
+          opt_0: "Hooggeregshof & Likwidasielitigasie", opt_1: "Skuldeiser & Skuldenaar Remedies", opt_2: "Kommersiële & Maatskappyreg", opt_3: "Bestorwe Boedels & Trusts",
+          mob_enq: "Opdrag", popia_link: "POPIA & Regskennisgewing",
+          popia_title: "Vertroulikheid & POPIA-nakoming",
+          popia_p1: "Alle persoonlike inligting wat via law.cpconsultings.me versend word, word streng verwerk vir botsingstoetse, regsevaluering en korrespondensie ingevolge POPIA.",
+          popia_p2: "Versending van 'n aanlyn navraag vestig nie 'n formele prokureur-kliënt mandaat totdat dit skriftelik deur Chris Pretorius aanvaar is nie."
+        }
+      }
+    };
+
+    let currentLang = 'en';
+    let currentTone = 'plain';
+    let currentCase = 0;
+
+    function renderTriage() {
+      const pack = content[currentLang][currentTone];
+      const item = pack.cases[currentCase];
+      document.getElementById('triTitle').textContent = item.title;
+      document.getElementById('triSummary').textContent = item.summary;
+      document.getElementById('triDocs').textContent = item.docs;
+      const list = document.getElementById('triSteps');
+      list.innerHTML = item.steps.map((s, idx) => `<li><span class="num">0${idx + 1}</span>${s}</li>`).join('');
+      document.querySelectorAll('.triage-btn').forEach((btn, i) => {
+        btn.classList.toggle('active', i === currentCase);
+      });
+    }
+
+    function renderAll() {
+      const pack = content[currentLang][currentTone];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (pack[key] !== undefined) el.textContent = pack[key];
+      });
+      document.documentElement.lang = currentLang;
+      renderTriage();
+    }
+
+    document.querySelectorAll('.triage-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentCase = Number(btn.getAttribute('data-case'));
+        renderTriage();
+      });
+    });
+
+    document.getElementById('triActionBtn').addEventListener('click', () => {
+      const topicSelect = document.getElementById('topic');
+      if (topicSelect.options[currentCase]) {
+        topicSelect.selectedIndex = currentCase;
+      }
+    });
+
+    document.getElementById('toneSelect').addEventListener('change', e => {
+      currentTone = e.target.value;
+      renderAll();
+    });
+
+    document.getElementById('themeSelect').addEventListener('change', e => {
+      document.documentElement.setAttribute('data-theme', e.target.value);
+    });
+
+    const langBtn = document.getElementById('langToggle');
+    langBtn.addEventListener('click', () => {
+      currentLang = currentLang === 'en' ? 'af' : 'en';
+      langBtn.textContent = currentLang === 'en' ? 'AF' : 'EN';
+      renderAll();
+    });
+
+    const popiaModal = document.getElementById('popiaModal');
+    document.getElementById('openPopia').addEventListener('click', () => popiaModal.classList.add('open'));
+    document.getElementById('closePopia').addEventListener('click', () => popiaModal.classList.remove('open'));
+    popiaModal.addEventListener('click', e => { if (e.target === popiaModal) popiaModal.classList.remove('open'); });
+
+    document.getElementById('legalForm').addEventListener('submit', async e => {
+      e.preventDefault();
+      const form = e.target;
+      const status = document.getElementById('formStatus');
+      const key = form.access_key.value;
+
+      if (key === 'YOUR_LEGAL_WEB3FORMS_KEY') {
+        const subject = encodeURIComponent(`CP Attorneys Legal Enquiry: ${form.topic.value}`);
+        const body = encodeURIComponent(
+          `Name: ${form.name.value}\n` +
+          `Phone/WhatsApp: ${form.phone.value}\n` +
+          `Email: ${form.email.value}\n` +
+          `Preferred Reply: ${form.preferred_contact.value}\n` +
+          `Practice Area: ${form.topic.value}\n\n` +
+          `${form.message.value}`
+        );
+        window.location.href = `mailto:legal@cpconsultings.me?subject=${subject}&body=${body}`;
+        status.textContent = currentLang === 'en'
+          ? "Opening your email app addressed to legal@cpconsultings.me..."
+          : "Maak u e-posprogram oop gerig aan legal@cpconsultings.me...";
+        return;
+      }
+
+      status.textContent = currentLang === 'en' ? "Sending legal instruction..." : "Stuur regsopdrag...";
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: new FormData(form) });
+        const data = await res.json();
+        if (data.success) {
+          status.textContent = currentLang === 'en'
+            ? "Thank you. Your instruction has been sent to legal@cpconsultings.me."
+            : "Dankie. U opdrag is na legal@cpconsultings.me gestuur.";
+          form.reset();
+        } else {
+          status.textContent = "Submission error. Please email legal@cpconsultings.me directly.";
+        }
+      } catch (err) {
+        status.textContent = "Network error. Please email legal@cpconsultings.me directly.";
+      }
+    });
+
+    renderAll();
+  </script>
+</body>
+</html>
